@@ -1,10 +1,10 @@
 # Hi, I'm Saturn 👋
 
-**CS @ UIC** · Graduating May 2027 · **Chicago, IL**
+**B.S. in Computer Science @ University of Illinois Chicago** · Expected May 2027 · **Chicago, IL**
 
-I build mobile applications, full-stack systems, and AI-powered tools — end-to-end. I care about shipping products that generate real user value: from an Android game integrated with live AdMob monetization, to a C++ graph engine parsing real map data, to full-stack web platforms. My background bridges mobile development, product monetization, and systems engineering.
+I build full-stack web applications, mobile games, and applied AI tools. Across university and personal projects, I've often taken primary responsibility for implementation, product direction, and coordinating development. I also use AI coding agents to investigate, plan, implement, debug, and test while owning the technical decisions, verification, and release approval.
 
-**Open to:** Software Engineering Internships (Summer 2026) · Mobile Development · Full-Stack · Monetization & Ads
+**Open to:** Software Engineering Internships & May 2027 New-Grad Roles · Full-Stack · Product Engineering · Applied AI
 
 ---
 
@@ -12,49 +12,67 @@ I build mobile applications, full-stack systems, and AI-powered tools — end-to
 
 | Layer | Tools |
 |---|---|
-| **Mobile / Monetization** | Capacitor (Android), AdMob |
-| **Full-Stack / Web** | TypeScript, Next.js, React, Supabase |
-| **Backend / Scripting** | Python, Java, SQLite, REST APIs |
-| **Systems / Low-level** | C, C++20, Memory Management, Data Structures |
-| **Tools** | Git, Linux, Makefile, Discord API |
+| **Web / Full-Stack** | JavaScript, TypeScript, React, Next.js, HTML/CSS |
+| **Applied AI & Data** | OpenAI API, Supabase (PostgreSQL + pgvector), SQL, SQLite |
+| **Mobile / Game** | Capacitor (Android), p5.js, AdMob (test mode) |
+| **Backend / Systems** | Java, JavaFX, Python, C, C++ |
+| **Workflow & Testing** | Git, GitHub Actions, Vercel, JUnit |
 
 ---
 
 ## 🚀 Featured Projects
 
-### [Trials of Tempo — Android Game](https://github.com/saturn-amarbat/Trials-Of-Tempo-The-Game-Mobile-version) — JavaScript · Capacitor
-Beat-synchronized endless runner ported from web browser to Android APK. Engineered the monetization pipeline by integrating real AdMob banner and interstitial ads for live revenue generation.
-> **Skills:** JavaScript, p5.js, Capacitor, Android, AdMob Monetization, Cross-platform
+### [Castward — Running Planner](https://github.com/jignacio1299/castward) — JavaScript · Open-Meteo & NWS APIs
+**Student Project Lead & Primary Implementer** on a team-built CS 422 running planner ([Demo](https://jignacio1299.github.io/castward/)). Recruited research participants, conducted user research, synthesized findings, and implemented run controls and whole-run forecast validation across midnight crossings and coverage gaps.
+> **Skills:** JavaScript, HTML/CSS, Open-Meteo API, NWS API, localStorage, User Research
 
 ---
 
-### [StageCraft — AI Event Planner](https://github.com/saturn-amarbat/SparkHacks-26-Project-Stage-Craft-Web-App) — TypeScript · SparkHacks
-Full-stack AI-powered event planning platform built and shipped in 24 hours. Integrated AI APIs for intelligent vendor recommendations, Supabase for real-time data + auth, deployed as a live web app.
-> **Skills:** TypeScript, Next.js, React, Supabase, AI API Integration, Full-Stack
+### [SATURNMADE — Engineering Portfolio](https://github.com/saturn-amarbat/personal-website) — Next.js · Vercel
+Owned product direction, visual design, implementation priorities, verification decisions, and release approval for my Next.js portfolio ([Portfolio](https://www.saturnmade.tech/)). Directed AI coding agents through implementation, debugging, CI checks, and staged release execution.
+> **Skills:** Next.js, React, JavaScript, GitHub Actions, Vercel
+
+---
+
+### [StageCraft — Theatrical Marketplace Prototype](https://github.com/saturn-amarbat/SparkHacks-26-Project-Stage-Craft-Web-App) — TypeScript · SparkHacks 2026
+Primary developer in a SparkHacks 2026 team prototype ([Live prototype](https://spark-hacks-26-project-stage-craft.vercel.app/)) connecting Next.js, TypeScript, Supabase (`pgvector`), and OpenAI APIs for semantic inventory search and conversational assistance. Fixed multi-turn cart product ID tracking and updated cart retrieval to use the authenticated user.
+> **Skills:** TypeScript, Next.js, Supabase, PostgreSQL, pgvector, OpenAI API
+
+---
+
+### [Trials of Tempo — Cross-Platform Rhythm Game](https://github.com/saturn-amarbat/Trials-Of-Tempo-The-Game-Mobile-version) — JavaScript · Capacitor
+Continued development of our team-origin ART151 browser rhythm game ([Original browser game](https://saturn-amarbat.github.io/Trials-Of-Tempo-The-Game/)) and extended it to Android with Capacitor. Features dynamic tempo progression, mobile controls, tap-based audio latency calibration, and AdMob rewarded ads in test mode. Broader desktop and mobile distribution is a future goal.
+> **Skills:** JavaScript, p5.js, Capacitor, Android, AdMob (test mode)
+
+---
+
+### [Checkers2088 — Multiplayer Java Game](https://github.com/saturn-amarbat/online-checkers) — Java 17 · JavaFX
+Solo academic Java project with a JavaFX client and TCP server-authoritative game engine enforcing forced captures, multi-jump sequences, and king promotion. Live matches run in memory, SQLite stores player records and leaderboard statistics, and JUnit tests verify core game rules.
+> **Skills:** Java 17, JavaFX, TCP Sockets, SQLite, JUnit 5
 
 ---
 
 ### [UIC Campus Map Router](https://github.com/saturn-amarbat/uic-campus-map-router) — C++
-Parses real OpenStreetMap JSON into a weighted walking graph and finds shortest paths using Dijkstra's algorithm. Ships both a CLI tool and a web map interface with autocomplete + visual routing. Built with C++, httplib, and a lightweight JS frontend.
-> **Skills:** Dijkstra, Graph ADT, OSM data parsing, HTTP server in C++, Makefile builds
+Parses OpenStreetMap JSON into a weighted walking graph and finds shortest paths using Dijkstra's algorithm, with a C++ HTTP adapter and web map interface.
+> **Skills:** C++, Dijkstra's Algorithm, Graph ADT, OSM Data Parsing, HTTP Server
 
 ---
 
 ### [Trade Ops — Stock Scanner](https://github.com/saturn-amarbat/trade-ops) — Python
-Automated momentum scanner that detects bull flag patterns in real-time across US stocks, posts live alerts to Discord, and persists data in SQLite. Ross Cameron-inspired trading automation pipeline.
-> **Skills:** Python, Discord API, SQLite, Financial Data, Real-time Automation
+Python CLI and scheduled momentum scanner connecting Alpaca market data, bull-flag detection, a local SQLite signal journal, and Discord webhook alerts.
+> **Skills:** Python, Alpaca API, Discord Webhooks, SQLite
 
 ---
 
 ### [Custom Memory Allocator](https://github.com/saturn-amarbat/Personal_Project_Memory_Allocator) — C
-Built a custom `malloc`/`free` from scratch in C. Manages a fixed 1MB heap with `allocator_init`, `s_malloc`, and `s_free`. Demonstrates manual pointer arithmetic and allocator design — a systems project uncommon in undergrad portfolios.
+Custom `malloc`/`free` implementation in C managing a fixed 1 MiB static heap with best-fit scanning, adjacent block coalescing, in-place `realloc`, and 8-byte size rounding.
 > **Skills:** C, Heap Management, Pointer Arithmetic, Systems Programming
 
 ---
 
-### [HashMap from Scratch](https://github.com/saturn-amarbat/HashMap-Implementation-) — C++20
-Production-quality C++20 hash table using separate chaining for collision resolution. Built to demonstrate deep data structures knowledge and modern C++ features.
-> **Skills:** C++20, Hash Tables, Collision Resolution, Memory Management
+### [HashMap from Scratch](https://github.com/saturn-amarbat/HashMap-Implementation-) — C++
+Coursework templated C++ hash table using separate chaining and dynamic resizing.
+> **Skills:** C++, Hash Tables, Collision Resolution, Data Structures
 
 ---
 
@@ -72,7 +90,6 @@ Production-quality C++20 hash table using separate chaining for collision resolu
 
 ## 📫 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-saturnmade.tech-brightgreen?style=for-the-badge&logo=vercel&logoColor=white)](https://saturnmade.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saturn-amarbat-tech)
-
-> *"The best app isn't the most technically complex one — it's the one people actually use."*
+[![Portfolio](https://img.shields.io/badge/Portfolio-saturnmade.tech-brightgreen?style=for-the-badge&logo=vercel&logoColor=white)](https://www.saturnmade.tech/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saturn-amarbat-tech/)
+[![Handshake](https://img.shields.io/badge/Handshake-UIC-red?style=for-the-badge)](https://uic.joinhandshake.com/profiles/saturn-amarbat-tech)
